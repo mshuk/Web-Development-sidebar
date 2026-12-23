@@ -1,4 +1,5 @@
 body {
     background-color: lightcoral;
     padding: 30px;
+    border: 5px solid red;
 }
