@@ -1,7 +1,55 @@
 body {
-    background-color: lightgreen;
-    margin: 50px;
-    border: 5px solid red;
-    padding: 30px;
-    
+    margin: 0;
+    background:
+        radial-gradient(
+            circle at 20% 30%,
+            #4267a5,
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 80% 70%,
+            #7c3aed,
+            transparent 35%
+        ),
+        #101827;
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    padding: 20px;
+    box-sizing: border-box;
+
+    border-radius: 24px;
+    background-color: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 12px;
+    transition: background 0.3s ease;
+}
+
+.sidebar-menu a:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.main-content {
+    flex: 1;
 }
