@@ -1,5 +1,6 @@
 body {
     margin: 0;
+    color: white; /* menetapkan warna teks kepada putih */
     background:
         radial-gradient(
             circle at 20% 30%,
